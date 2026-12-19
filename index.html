@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ryan DeVries is a Senior Cloud Data Engineer at Manning &amp; Napier in Rochester, NY. His work spans Azure infrastructure, financial reporting, and applied AI." />
   <title>Ryan DeVries ☁ Senior Cloud Data Engineer</title>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-WS97J8S9ZQ"></script>
@@ -15,291 +16,146 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'auto' } catch {}</script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-
-  <nav id="nav">
-    <a href="#hero" class="nav-logo">rdev/</a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button id="theme-toggle" aria-label="Toggle dark mode">
-      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<header>
+  <nav aria-label="Main">
+    <a class="logo" href="#hero">rdev<span>/</span></a>
+    <div id="links">
+      <a href="#projects">What I do</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <button id="theme" aria-label="Toggle color theme">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 1 0 0-10M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M20 4l-1.5 1.5m-13 13L4 20"/></svg>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z"/></svg>
     </button>
+    <button id="menu" aria-label="Navigation menu" aria-expanded="false" aria-controls="links"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
   </nav>
-
-  <!-- HERO -->
+</header>
+<main>
   <section id="hero">
-    <div class="hero-text">
-      <h1>Ryan <span class="highlight">DeVries</span></h1>
-      <p class="hero-title"><strong>Senior Cloud Data Engineer</strong></p>
-      <p class="hero-subtitle">@ Manning &amp; Napier &nbsp;·&nbsp; Rochester, NY</p>
-      <p class="hero-bio">
-        Cloud and data engineering in financial services, with a focus on Azure, SQL, and Power BI.
-      </p>
-      <div class="hero-actions">
-        <a href="mailto:rj@ryandevries.com" class="btn-primary">Get in touch</a>
-        <a href="https://github.com/ryandevries" target="_blank" class="btn-secondary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+    <div class="wrap intro">
+      <div>
+        <div class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0"/></svg> Rochester, NY</div>
+        <h1>Ryan DeVries<span>.</span></h1>
+        <div class="role">Senior Cloud Data Engineer</div>
+        <p>At Manning &amp; Napier, I build the cloud infrastructure and data platforms behind our financial reporting. I also lead our efforts to adopt AI across the firm.</p>
+        <div class="actions">
+          <a class="primary" href="#projects">What I do <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="social"><a href="https://github.com/ryandevries" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
           GitHub
         </a>
-        <a href="https://www.linkedin.com/in/ryandevries/" target="_blank" class="btn-secondary">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <a href="https://www.linkedin.com/in/ryandevries/" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           LinkedIn
-        </a>
+        </a></div>
       </div>
-    </div>
-    <div class="hero-image">
-      <img src="me.png" alt="Ryan DeVries" />
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">About</span>
-        <h2>Background</h2>
-      </div>
-      <div class="about-text">
-          <p>
-            I'm Ryan, a Cloud Data Engineer based in Rochester, NY with over a decade at 
-            Manning &amp; Napier, a financial services firm. My career has grown from database 
-            administration and systems work into cloud engineering, and now into data engineering 
-            and AI strategy.
-          </p>
-          <p>
-            Today I sit at the intersection of infrastructure, data, and development. 
-            I design data warehouse schemas, build ETL pipelines that integrate our 
-            third-party systems, and deliver enterprise Power BI solutions with proper CI/CD and 
-            version control. I also lead our AI adoption efforts, evaluating GitHub Copilot, 
-            Claude, and other tools.
-          </p>
-        </div>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Skills</span>
-        <h2>What I Work With</h2>
-      </div>
-      <div class="skill-quad">
-          <div class="skill-group">
-            <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>Cloud &amp; Infrastructure</h3>
-            <div class="card-tags"><span>Azure</span><span>Entra ID</span><span>M365</span><span>Bicep / IaC</span><span>Azure Blob Storage</span><span>Azure Key Vault</span><span>Azure VMware Solution</span><span>Palo Alto / Panorama</span><span>Windows Server</span><span>Active Directory</span><span>IIS</span></div>
-          </div>
-          <div class="skill-group">
-            <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>Data Engineering</h3>
-            <div class="card-tags"><span>Azure SQL</span><span>SQL Server</span><span>Azure Data Factory</span><span>Data Warehouse Design</span><span>ETL Pipelines</span><span>Query Performance Tuning</span><span>T-SQL</span><span>Salesforce</span></div>
-          </div>
-          <div class="skill-group">
-            <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>BI &amp; DevOps</h3>
-            <div class="card-tags"><span>Power BI</span><span>Azure DevOps</span><span>CI/CD Pipelines</span><span>Deployment Pipelines</span><span>Git</span><span>PowerShell</span></div>
-          </div>
-          <div class="skill-group">
-            <h3><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>AI &amp; Emerging Tech</h3>
-            <div class="card-tags"><span>GitHub Copilot</span><span>Claude</span><span>LLM Evaluation</span><span>AI Adoption Strategy</span></div>
-          </div>
+      <div class="portrait">
+        <img src="me.png" width="300" height="300" alt="Illustrated portrait of Ryan DeVries">
+        <i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13 1 4.5 4.5 0 0 1 0 9Z"/></svg></i>
+        <i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg></i>
+        <i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 7l-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg></i>
+        <i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4Q11 13 19 14Q11 15 10 23Q9 15 1 14Q9 13 10 4ZM19 1v7m-3.5-3.5h7"/></svg></i>
       </div>
     </div>
   </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Experience</span>
-        <h2>Career History</h2>
-      </div>
-      <div class="timeline">
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Mar 2025 – Present</span>
-            <span class="tl-company">Manning &amp; Napier</span>
-          </div>
-          <div class="tl-body">
-            <h3>Senior Cloud Data Engineer</h3>
-            <ul>
-              <li>Designing Azure SQL data warehouse schemas for enterprise business reporting.</li>
-              <li>Building ETL pipelines via Azure Data Factory for third-party system integrations.</li>
-              <li>Delivering enterprise Power BI with Git integration and dev/test/prod deployment pipelines.</li>
-              <li>Managing Azure cloud resources for internally developed solutions end-to-end.</li>
-              <li>Leading company-wide AI adoption: evaluating GitHub Copilot, Claude, and LLMs for engineering and business use cases.</li>
-              <li>Collaborating with infrastructure on Entra ID, AVS, and Palo Alto / Panorama.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Jan 2021 – Mar 2025</span>
-            <span class="tl-company">Manning &amp; Napier</span>
-          </div>
-          <div class="tl-body">
-            <h3>Cloud Engineer</h3>
-            <ul>
-              <li>Architected Azure infrastructure using Bicep IaC deployed via Azure DevOps CI/CD pipelines.</li>
-              <li>Built a custom Azure Billing Dashboard and identified thousands of dollars in monthly savings.</li>
-              <li>Managed Entra ID, M365, and Azure resource governance across the organization.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Dec 2014 – Jan 2021</span>
-            <span class="tl-company">Manning &amp; Napier</span>
-          </div>
-          <div class="tl-body">
-            <h3>Database Administrator</h3>
-            <ul>
-              <li>Administered 30+ SQL Server instances across SQL Server 2000–2012.</li>
-              <li>Standardized configuration, monitoring, and documentation across all database environments.</li>
-              <li>Managed database refreshes from Production to Test/Dev environments.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Sep 2012 – Dec 2014</span>
-            <span class="tl-company">D4 LLC</span>
-          </div>
-          <div class="tl-body">
-            <h3>Systems Administrator</h3>
-            <ul>
-              <li>Migrated Exchange 2003 environment to Exchange 2010.</li>
-              <li>Implemented Nagios monitoring for 180 hosts and 1,500+ services.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Dec 2011 – Sep 2012</span>
-            <span class="tl-company">Family First of NY FCU</span>
-          </div>
-          <div class="tl-body">
-            <h3>Information Services Intern</h3>
-            <ul>
-              <li>Implemented Openfire RTC for interoffice communication at zero cost.</li>
-              <li>Deployed DFS for file replication between branch offices.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="tl-item reveal">
-          <div class="tl-meta">
-            <span class="tl-date">Nov 2010 – May 2011</span>
-            <span class="tl-company">Wegmans Food Markets</span>
-          </div>
-          <div class="tl-body">
-            <h3>Windows Sysadmin Co-Op</h3>
-            <ul>
-              <li>Managed employee access in Active Directory and Exchange 2010.</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Projects</span>
-        <h2>Notable Work</h2>
-      </div>
-      <div class="cards">
-
-        <div class="card reveal">
-          <h3>Azure Billing Dashboard</h3>
-          <p>Custom cost-management dashboard for IT leadership. Analysis of billing data surfaced thousands of dollars in monthly cloud savings.</p>
-          <div class="card-tags">
-            <span>Azure</span><span>Cost Optimization</span><span>Power BI</span>
-          </div>
-        </div>
-
-        <div class="card reveal">
-          <h3>Enterprise Power BI Platform</h3>
-          <p>Company-wide reporting platform with Git integration and deployment pipelines, introducing dev/test/prod promotion and version control to the BI lifecycle.</p>
-          <div class="card-tags">
-            <span>Power BI</span><span>Azure DevOps</span><span>CI/CD</span><span>Git</span>
-          </div>
-        </div>
-
-        <div class="card reveal">
-          <h3>AUM Data Warehouse</h3>
-          <p>Comprehensive Assets Under Management dataset giving the finance team consistent, auditable monthly reporting sourced from multiple upstream systems.</p>
-          <div class="card-tags">
-            <span>Azure SQL</span><span>Azure Data Factory</span><span>Data Modeling</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Education</span>
-        <h2>Academic Background</h2>
-      </div>
-      <div class="edu-card reveal">
-        <div class="edu-icon">
-          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 10v6M2 10l10-5 10 5-10 5-10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+  <section id="projects">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <div class="practice">
+        <div>
+          <div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-1-10 7 7 0 0 1 13 1 4.5 4.5 0 0 1 0 9Z"/></svg></div>
+          <h3>Cloud infrastructure</h3>
+          <p>I use Bicep and Azure DevOps to automate Azure deployments and make changes easier to review.</p>
         </div>
         <div>
-          <h3>Rochester Institute of Technology</h3>
-          <p class="edu-degree">BS, Information Security &amp; Forensics &nbsp;·&nbsp; 2008 – 2012</p>
-          <div class="card-tags">
-            <span>GPA 3.56</span>
-            <span>Graduated with Honors</span>
-            <span>Honors Program</span>
-            <span>Golisano College of Computing</span>
-          </div>
+          <div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6a8 3 0 1 0 16 0 8 3 0 1 0-16 0v12a8 3 0 0 0 16 0V6M4 12a8 3 0 0 0 16 0"/></svg></div>
+          <h3>Data engineering</h3>
+          <p>I build data pipelines that give our finance team a consistent monthly view of assets under management.</p>
+        </div>
+        <div>
+          <div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4Q11 13 19 14Q11 15 10 23Q9 15 1 14Q9 13 10 4ZM19 1v7m-3.5-3.5h7"/></svg></div>
+          <h3>Applied AI</h3>
+          <p>I help teams assess where tools like GitHub Copilot and Claude can save time on everyday tasks.</p>
         </div>
       </div>
     </div>
   </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section-alt">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">Contact</span>
-        <h2>Get In Touch</h2>
-      </div>
-      <p class="contact-intro">I'm always happy to connect!</p>
-      <a href="mailto:rj@ryandevries.com" class="contact-email">rj@ryandevries.com</a>
-      <div class="contact-links">
-        <a href="https://github.com/ryandevries" target="_blank">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-          GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/ryandevries/" target="_blank">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-      </div>
+  <section id="about" class="wrap split">
+    <h2>About me</h2>
+    <div>
+      <p>I started out as a systems administrator. In 2014, I joined Manning &amp; Napier as a database administrator and spent six years working with SQL Server before moving into cloud and data engineering.</p>
+      <p>That background comes in handy when a number in a report looks off. I enjoy tracing it back through the database and the pipeline to see where things went wrong.</p>
+      <p id="skills">I care about how easy it is for someone else to pick up my work. For our Power BI reports, I set up Git and deployment pipelines so teammates can see what changed and test it before publishing.</p>
     </div>
   </section>
-
-  <footer>
+  <section id="experience" class="wrap split">
+    <h2>Experience</h2>
+    <div>
+      <h3>Manning &amp; Napier</h3>
+      <details>
+          <summary>Senior Cloud Data Engineer<small>Mar 2025 – Present</small></summary>
+          <ul><li>Design the Azure SQL data warehouse that supports financial reporting.</li>
+              <li>Build pipelines in Azure Data Factory to bring data from third-party systems into the warehouse.</li>
+              <li>Maintain separate development, test, and production environments for Power BI reports.</li>
+              <li>Manage Azure resources for applications we build in-house.</li>
+              <li>Lead the firm’s evaluation of AI tools for software development and business operations.</li>
+              <li>Work with the infrastructure team on Microsoft Entra ID, Azure VMware Solution, and firewall management with Palo Alto Panorama.</li></ul>
+        </details>
+      <details>
+          <summary>Cloud Engineer<small>Jan 2021 – Mar 2025</small></summary>
+          <ul><li>Defined Azure infrastructure in Bicep and automated deployments with Azure DevOps.</li>
+              <li>Built a Power BI dashboard to analyze Azure spending and identified thousands of dollars in potential monthly savings.</li>
+              <li>Managed Microsoft Entra ID, Microsoft 365, and policies for Azure resources across the firm.</li></ul>
+        </details>
+      <details>
+          <summary>Database Administrator<small>Dec 2014 – Jan 2021</small></summary>
+          <ul><li>Managed 30+ SQL Server instances running versions from 2000 through 2012.</li>
+              <li>Standardized configuration, monitoring, and documentation across all database environments.</li>
+              <li>Refreshed development and test databases with data from production.</li></ul>
+        </details>
+      <h3>Earlier roles</h3>
+      <details>
+          <summary>Systems Administrator at D4 LLC<small>Sep 2012 – Dec 2014</small></summary>
+          <ul><li>Migrated the company’s email system from Exchange 2003 to Exchange 2010.</li>
+              <li>Set up Nagios to monitor 180 hosts and 1,500+ services.</li></ul>
+        </details>
+      <details>
+          <summary>Information Services Intern at Family First of NY FCU<small>Dec 2011 – Sep 2012</small></summary>
+          <ul><li>Set up Openfire so employees could chat across offices at no cost.</li>
+              <li>Configured DFS to replicate files between branch offices.</li></ul>
+        </details>
+      <details>
+          <summary>Windows Sysadmin Co-Op at Wegmans Food Markets<small>Nov 2010 – May 2011</small></summary>
+          <ul><li>Managed employee access in Active Directory and Exchange 2010.</li></ul>
+        </details>
+      <h3 id="education">Rochester Institute of Technology</h3>
+      <p>BS in Information Security &amp; Forensics, with honors, 2012</p>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <a class="email" href="mailto:rj@ryandevries.com">rj@ryandevries.com</a>
+      <div class="social"><a href="https://github.com/ryandevries" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/ryandevries/" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a></div>
+    </div>
+  </section>
+</main>
+<footer>
     <span>© 2026 Ryan DeVries</span>
     <a href="https://github.com/ryandevries/ryandevries.github.io" target="_blank" class="footer-link">View source</a>
   </footer>

@@ -1,46 +1,34 @@
-// ── Theme toggle ──────────────────────────────────────────────────
 const root = document.documentElement;
-const toggle = document.getElementById('theme-toggle');
-const stored = localStorage.getItem('theme');
-const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+const system = matchMedia('(prefers-color-scheme: dark)');
+const theme = document.querySelector('#theme');
+const menu = document.querySelector('#menu');
+const links = document.querySelector('#links');
 
-// Apply saved preference, or fall back to system
-if (stored) {
-  root.setAttribute('data-theme', stored);
-} else if (prefersDark) {
-  root.setAttribute('data-theme', 'dark');
-} else {
-  root.setAttribute('data-theme', 'light');
+function syncTheme() {
+  const dark = root.dataset.theme === 'dark' ||
+    (root.dataset.theme !== 'light' && system.matches);
+  root.classList.toggle('night', dark);
+  theme.setAttribute('aria-label', dark ? 'Use light theme' : 'Use dark theme');
 }
-
-toggle.addEventListener('click', () => {
-  const current = root.getAttribute('data-theme');
-  const next = current === 'dark' ? 'light' : 'dark';
-  root.setAttribute('data-theme', next);
-  localStorage.setItem('theme', next);
+syncTheme();
+system.addEventListener('change', syncTheme);
+theme.addEventListener('click', () => {
+  root.dataset.theme = root.classList.contains('night') ? 'light' : 'dark';
+  syncTheme();
+  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
 });
 
-// ── Active nav link on scroll ─────────────────────────────────────
-const sections = [...document.querySelectorAll('section[id]')];
-const navLinks = [...document.querySelectorAll('.nav-links a')];
-
-window.addEventListener('scroll', () => {
-  const y = window.scrollY + 80;
-  let current = '';
-  sections.forEach(s => { if (y >= s.offsetTop) current = s.id; });
-  navLinks.forEach(a => {
-    a.classList.toggle('active', a.getAttribute('href') === `#${current}`);
-  });
-}, { passive: true });
-
-// Scroll reveal
-const reveals = document.querySelectorAll('.reveal');
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(e => {
-    if (e.isIntersecting) {
-      e.target.classList.add('in');
-      observer.unobserve(e.target);
-    }
-  });
-}, { threshold: 0.1 });
-reveals.forEach(el => observer.observe(el));
+function setMenu(open) {
+  menu.setAttribute('aria-expanded', String(open));
+  links.classList.toggle('open', open);
+}
+menu.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target)) setMenu(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && links.classList.contains('open')) {
+    setMenu(false);
+    menu.focus();
+  }
+});
